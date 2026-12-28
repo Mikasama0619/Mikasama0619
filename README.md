@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Mikasama0619/Mikasama0619/main/assets/norm-lattice.svg" alt="Zisheng Shen · 沈子盛 — the lattice of ℤ[√−5] with the point 1 + √−5 highlighted"></p>
+<p align="center"><img width="100%" src="./assets/norm-lattice.svg" alt="Zisheng Shen · 沈子盛 — the lattice of ℤ[√−5] with the point 1 + √−5 highlighted"></p>
 
 <h1 align="center">沈子盛 · Zisheng Shen</h1>
 <p align="center">独立研究者 · Independent researcher<br>数论与形式化证明 · Number theory and formal proofs</p>
