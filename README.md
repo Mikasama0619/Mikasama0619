@@ -1,6 +1,6 @@
-<p align="center"><img width="100%" src="./assets/norm-lattice.svg" alt="Zisheng Shen · 沈子盛 — the lattice of ℤ[√−5] with the point 1 + √−5 highlighted"></p>
+<p align="center"><img width="100%" src="./assets/norm-lattice.svg" alt="Mika — the lattice of ℤ[√−5] with the point 1 + √−5 highlighted"></p>
 
-<h1 align="center">沈子盛 · Zisheng Shen</h1>
+<h1 align="center">Mika</h1>
 <p align="center">独立研究者 · Independent researcher<br>数论与形式化证明 · Number theory and formal proofs</p>
 
 <p align="center">
@@ -9,9 +9,17 @@
   <a href="https://github.com/Mikasama0619/AI-Mathematics-Achievements/blob/main/catalog/papers.md">论文溯源 · Sources</a>
 </p>
 
-我曾经很怕数学公式。工作之余，我开始和 AI 一起读证明，把一个大问题拆成 Lean 能逐条检查的小命题。现在，最让我着迷的时刻是找到一个反例之后，接着问一句：这样的例子究竟有多少？
+从初中开始，家里人用暴力逼我学数学。后来有很长一段时间，光是看到一道方程、一行公式，我心里就会发怵，甚至还没来得及看清题目在问什么。
 
-I used to find mathematical notation intimidating. After work, I began exploring proofs with AI, breaking each argument into small claims I could check in Lean. My favorite moment comes just after finding a counterexample, when I can ask **how many more are there?**
+工作以后，我开始在下班后和 AI 一起读证明。这一次，我可以自己决定学什么、学多久。哪一步没看懂，就停下来，换个例子再试。慢慢地，我发现自己会为了一道感兴趣的题，主动坐下来研究好几个小时。
+
+现在，找到一个反例之后，我最想追问的是，**这样的例子究竟有多少？**
+
+When I was in middle school, members of my family used violence to force me to study math. For a long time afterward, just seeing an equation or a line of mathematical notation filled me with dread, even before I had a chance to read the question.
+
+Years later, I started exploring proofs with AI after work. This time, I could choose what to study and how long to spend on it. If a step puzzled me, I could pause and try another example. Gradually, I found myself spending hours on a problem simply because I wanted to know the answer.
+
+These days, when I find a counterexample, my first question is **how many more are there?**
 
 ## 从一个反例到五项定理 · From one example to five theorems
 
